@@ -4,7 +4,7 @@ const BIO_DATA = {
     "avatar": "img/mikkipastel_logo.webp",
     "bio": [
       "👩‍💻 Full-time Android Developer",
-      "🌐 Part-time Dec & Tech Content Creator",
+      "🌐 Part-time Dev & Tech Content Creator",
       "🌐 Part-time Developer Community"
     ]
   },
